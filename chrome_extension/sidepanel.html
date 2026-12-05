@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishGuard AI</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo">P</div>
+      <div>
+        <h2>PhishGuard AI</h2>
+        <p>Email Security Assistant</p>
+      </div>
+    </div>
+
+    <span class="status-dot">● Active</span>
+  </header>
+
+  <main>
+
+    <section class="welcome">
+      <p class="eyebrow">AI EMAIL PROTECTION</p>
+      <h1>Your inbox,<br>protected intelligently.</h1>
+      <p class="description">
+        Analyse an opened Gmail message for potential
+        phishing threats using machine learning.
+      </p>
+    </section>
+
+    <section class="scan-card">
+      <div class="scan-icon">⌕</div>
+
+      <h3>Ready to scan?</h3>
+
+      <p>
+        Open an email in Gmail and scan it for
+        suspicious characteristics.
+      </p>
+
+      <button id="scanButton">
+        <span>⌕</span> Scan This Email
+      </button>
+
+      <p id="statusMessage" class="status-message">
+        Waiting for your scan...
+      </p>
+    </section>
+
+    <section id="resultCard" class="result-card hidden">
+
+      <p class="eyebrow">SCAN ASSESSMENT</p>
+
+      <div id="resultBadge" class="result-badge"></div>
+
+      <h2 id="resultTitle"></h2>
+
+      <p id="resultDescription"></p>
+
+      <div class="score-header">
+        <span>Phishing score</span>
+        <strong id="scoreValue">0%</strong>
+      </div>
+
+      <div class="progress-track">
+        <div id="scoreBar" class="progress-bar"></div>
+      </div>
+
+      <div class="email-details">
+        <p><strong>Sender:</strong> <span id="senderValue"></span></p>
+        <p><strong>Subject:</strong> <span id="subjectValue"></span></p>
+      </div>
+
+      <div class="recommendation">
+        <h4>Security recommendation</h4>
+        <p id="recommendationText"></p>
+      </div>
+
+      <p class="disclaimer">
+        This is an automated model assessment, not a guarantee
+        that an email is safe or malicious.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>PhishGuard AI · Machine Learning Email Protection</p>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+
+</body>
+</html>
