@@ -5,3 +5,4 @@ scikit-learn==1.7.2
 numpy==1.26.4
 scipy==1.15.3
 pandas
+pyarrow==19.0.1
